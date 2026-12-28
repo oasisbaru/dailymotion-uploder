@@ -1,0 +1,45 @@
+name: Upload Dailymotion
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # dicek tiap jam; kalau jatah habis, langsung selesai
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "cek = tes login saja, upload = jalankan"
+        type: choice
+        options: [cek, upload]
+        default: cek
+
+permissions:
+  contents: write
+
+concurrency:
+  group: upload-dailymotion
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Siapkan alat
+        run: |
+          pip install -q gdown requests
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Jalankan
+        env:
+          DM_API_KEY: ${{ secrets.DM_API_KEY }}
+          DM_API_SECRET: ${{ secrets.DM_API_SECRET }}
+          DM_USERNAME: ${{ secrets.DM_USERNAME }}
+          DM_PASSWORD: ${{ secrets.DM_PASSWORD }}
+        run: python upload.py ${{ inputs.mode == 'cek' && '--cek' || '' }}
