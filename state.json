@@ -13,6 +13,13 @@
       "part_len": 3600,
       "total": 3,
       "done": 3
+    },
+    "15JCDYHOzqoQ7iJ_dfdcC6hUQ20BaXweE": {
+      "title": "MALAM JUMAT MAIN SAMA GRAN, EUNBi, MiNG MING YEAYYY - FIVE HEARTS UNDER ONE ROOF #3 [CuhI1miQ9-Q]",
+      "duration": 15354.427211,
+      "part_len": 3600,
+      "total": 5,
+      "done": 1
     }
   },
   "uploads": [
@@ -45,7 +52,17 @@
       "t": 1798423947.33462,
       "sec": 1627.878005,
       "id": "xc8y3ia"
+    },
+    {
+      "t": 1798424053.8361578,
+      "sec": 3600.032667,
+      "id": "xc8y3x6"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc8y3x6",
+      "folder": "DEANKT - FIVE HEARTS UNDER ONE ROOF"
+    }
+  ]
 }
