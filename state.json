@@ -19,7 +19,7 @@
       "duration": 15354.427211,
       "part_len": 3600,
       "total": 5,
-      "done": 2
+      "done": 3
     }
   },
   "uploads": [
@@ -62,7 +62,17 @@
       "t": 1798424097.6289456,
       "sec": 3600.049,
       "id": "xc8y42q"
+    },
+    {
+      "t": 1798424135.4115179,
+      "sec": 3600.032,
+      "id": "xc8y48y"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc8y48y",
+      "folder": "DEANKT - FIVE HEARTS UNDER ONE ROOF"
+    }
+  ]
 }
