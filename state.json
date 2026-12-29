@@ -27,6 +27,13 @@
       "part_len": 3600,
       "total": 4,
       "done": 4
+    },
+    "1-wPjjyMw8OYYggdqsyG_L614O7CZ4hF9": {
+      "title": "KITA DECIDE AKAN PILIH YANG MANA - FIVE HEART UNDER ONE ROOF 2 #2 [rSJ7LEjQBrE]",
+      "duration": 9630.081451,
+      "part_len": 3600,
+      "total": 3,
+      "done": 1
     }
   },
   "uploads": [
@@ -49,7 +56,17 @@
       "t": 1798547680.570776,
       "sec": 3415.419002,
       "id": "xc9fvm2"
+    },
+    {
+      "t": 1798547769.4476562,
+      "sec": 3600.032667,
+      "id": "xc9fw1i"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9fw1i",
+      "folder": "DEANKT - FIVE HEART UNDER ONE ROOF 2"
+    }
+  ]
 }
