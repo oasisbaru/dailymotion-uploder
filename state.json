@@ -34,6 +34,13 @@
       "part_len": 3600,
       "total": 3,
       "done": 3
+    },
+    "1VwYKvTZ833VA86wPjCkH80v_N8ahlua5": {
+      "title": "PEW PEW PEW PEW PEW PEW BU DOK MALAM INI [_zgOVv_BuBQ]",
+      "duration": 15907.941,
+      "part_len": 3600,
+      "total": 5,
+      "done": 1
     }
   },
   "uploads": [
@@ -71,7 +78,17 @@
       "t": 1798547867.4319713,
       "sec": 2430.081995,
       "id": "xc9fwky"
+    },
+    {
+      "t": 1798547960.664879,
+      "sec": 3600.001,
+      "id": "xc9fx46"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9fx46",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
