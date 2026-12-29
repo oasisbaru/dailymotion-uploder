@@ -20,64 +20,26 @@
       "part_len": 3600,
       "total": 5,
       "done": 5
+    },
+    "1EeJGaJNc_RD_Tg2_wEIf0LtpvKRnkXLk": {
+      "title": "SIAPAKAH YANG AKAN KITA PILIH MALAM INI\uff1f\uff1f\uff1f FIVE HEART UNDER ONE ROOF 2 (EYE TRACKER ON) [SfZAIDWvALo]",
+      "duration": 14215.418776,
+      "part_len": 3600,
+      "total": 4,
+      "done": 1
     }
   },
   "uploads": [
     {
-      "t": 1798423758.0202847,
+      "t": 1798515858.4805062,
       "sec": 3600.032667,
-      "id": "xc8y2pu"
-    },
-    {
-      "t": 1798423797.33491,
-      "sec": 3600.049,
-      "id": "xc8y2z2"
-    },
-    {
-      "t": 1798423810.6897573,
-      "sec": 140.082993,
-      "id": "xc8y312"
-    },
-    {
-      "t": 1798423877.8734963,
-      "sec": 3600.032667,
-      "id": "xc8y3a6"
-    },
-    {
-      "t": 1798423924.9127727,
-      "sec": 3600.05,
-      "id": "xc8y3gu"
-    },
-    {
-      "t": 1798423947.33462,
-      "sec": 1627.878005,
-      "id": "xc8y3ia"
-    },
-    {
-      "t": 1798424053.8361578,
-      "sec": 3600.032667,
-      "id": "xc8y3x6"
-    },
-    {
-      "t": 1798424097.6289456,
-      "sec": 3600.049,
-      "id": "xc8y42q"
-    },
-    {
-      "t": 1798424135.4115179,
-      "sec": 3600.032,
-      "id": "xc8y48y"
-    },
-    {
-      "t": 1798424170.1155524,
-      "sec": 3600.049,
-      "id": "xc8y4da"
-    },
-    {
-      "t": 1798424189.6466537,
-      "sec": 954.427007,
-      "id": "xc8y4fa"
+      "id": "xc9b4va"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9b4va",
+      "folder": "DEANKT - FIVE HEART UNDER ONE ROOF 2"
+    }
+  ]
 }
