@@ -40,7 +40,7 @@
       "duration": 15907.941,
       "part_len": 3600,
       "total": 5,
-      "done": 4
+      "done": 5
     }
   },
   "uploads": [
@@ -83,7 +83,17 @@
       "t": 1798622620.7298756,
       "sec": 3600.001,
       "id": "xc9o4r2"
+    },
+    {
+      "t": 1798622654.9843395,
+      "sec": 1507.941,
+      "id": "xc9o4xe"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9o4xe",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
