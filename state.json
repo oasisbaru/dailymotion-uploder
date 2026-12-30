@@ -55,6 +55,13 @@
       "part_len": 3600,
       "total": 4,
       "done": 4
+    },
+    "1B6ysaLsrlBMwrMqgx258TcDoKa-pDs86": {
+      "title": "GILS EPOSSSSSS - KITA TAMATKAN HAREM ENDING WOW - KNOWLEDGE OR LADY #5 [j1HZ6e23jbA]",
+      "duration": 17876.462585,
+      "part_len": 3600,
+      "total": 5,
+      "done": 1
     }
   },
   "uploads": [
@@ -102,7 +109,17 @@
       "t": 1798652700.3925903,
       "sec": 2592.968005,
       "id": "xc9sr2i"
+    },
+    {
+      "t": 1798652832.2478306,
+      "sec": 3600.032667,
+      "id": "xc9srk6"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9srk6",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
