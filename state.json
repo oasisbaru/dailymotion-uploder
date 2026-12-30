@@ -41,6 +41,13 @@
       "part_len": 3600,
       "total": 5,
       "done": 5
+    },
+    "1pS_pJ3xnfj6xvVbzV9OrQpyoLC0u_6Hr": {
+      "title": "TIDUR-TIDUR - BOCIL AVRIL VS BOCIL SERENA VS BOCIL BU DOK - KNOWLEDGE OR LADY #2-1 [gq2YMVVnzYs]",
+      "duration": 4819.481,
+      "part_len": 3600,
+      "total": 2,
+      "done": 1
     }
   },
   "uploads": [
@@ -88,7 +95,17 @@
       "t": 1798622654.9843395,
       "sec": 1507.941,
       "id": "xc9o4xe"
+    },
+    {
+      "t": 1798622712.157108,
+      "sec": 3600.016667,
+      "id": "xc9o57i"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9o57i",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
