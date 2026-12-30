@@ -48,39 +48,16 @@
       "part_len": 3600,
       "total": 2,
       "done": 2
+    },
+    "1CgfPNFIKJCTvlwuDjZ359X9RAfR9FKGK": {
+      "title": "KITA TAMATKAN SEMUA ENDING SERENA DAN AVRIL - KNOWLEDGE OR LADY #4 [lMLbZA7rFsI]",
+      "duration": 13392.967982,
+      "part_len": 3600,
+      "total": 4,
+      "done": 1
     }
   },
   "uploads": [
-    {
-      "t": 1798547680.570776,
-      "sec": 3415.419002,
-      "id": "xc9fvm2"
-    },
-    {
-      "t": 1798547769.4476562,
-      "sec": 3600.032667,
-      "id": "xc9fw1i"
-    },
-    {
-      "t": 1798547826.9879386,
-      "sec": 3600.033,
-      "id": "xc9fwce"
-    },
-    {
-      "t": 1798547867.4319713,
-      "sec": 2430.081995,
-      "id": "xc9fwky"
-    },
-    {
-      "t": 1798547960.664879,
-      "sec": 3600.001,
-      "id": "xc9fx46"
-    },
-    {
-      "t": 1798548013.975661,
-      "sec": 3600.001,
-      "id": "xc9fxdu"
-    },
     {
       "t": 1798622549.65332,
       "sec": 3600.001,
@@ -105,7 +82,17 @@
       "t": 1798622728.4505825,
       "sec": 1219.481,
       "id": "xc9o59i"
+    },
+    {
+      "t": 1798652568.7456403,
+      "sec": 3600.032667,
+      "id": "xc9sqjm"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xc9sqjm",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
