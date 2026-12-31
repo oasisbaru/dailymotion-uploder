@@ -68,7 +68,7 @@
       "duration": 15154.689161,
       "part_len": 3600,
       "total": 5,
-      "done": 1
+      "done": 2
     }
   },
   "uploads": [
@@ -91,7 +91,17 @@
       "t": 1798754059.593613,
       "sec": 3600.032667,
       "id": "xca4tui"
+    },
+    {
+      "t": 1798754084.5022595,
+      "sec": 3600.032,
+      "id": "xca4tx2"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xca4tx2",
+      "folder": "DEANKT - TRILOGY OF THE MOON"
+    }
+  ]
 }
