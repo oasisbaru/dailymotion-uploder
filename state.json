@@ -69,6 +69,13 @@
       "part_len": 3600,
       "total": 5,
       "done": 5
+    },
+    "1C4s__8AgxjvpWIxjnXTUMwoQL_589ijC": {
+      "title": "SHANGHAI IRL \ud83c\udde8\ud83c\uddf3 WOW CLUB B2F [e7cKp1g2EIo]",
+      "duration": 11311.101,
+      "part_len": 3600,
+      "total": 4,
+      "done": 1
     }
   },
   "uploads": [
@@ -111,7 +118,17 @@
       "t": 1798754179.285538,
       "sec": 754.689002,
       "id": "xca4u6a"
+    },
+    {
+      "t": 1798754209.1738415,
+      "sec": 3600.001,
+      "id": "xca4u9m"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xca4u9m",
+      "folder": "first"
+    }
+  ]
 }
