@@ -75,7 +75,7 @@
       "duration": 11311.101,
       "part_len": 3600,
       "total": 4,
-      "done": 1
+      "done": 2
     }
   },
   "uploads": [
@@ -123,7 +123,17 @@
       "t": 1798754209.1738415,
       "sec": 3600.001,
       "id": "xca4u9m"
+    },
+    {
+      "t": 1798754229.6164892,
+      "sec": 3600.001,
+      "id": "xca4uby"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xca4uby",
+      "folder": "first"
+    }
+  ]
 }
