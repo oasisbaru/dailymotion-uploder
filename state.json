@@ -61,7 +61,7 @@
       "duration": 17876.462585,
       "part_len": 3600,
       "total": 5,
-      "done": 4
+      "done": 5
     }
   },
   "uploads": [
@@ -104,7 +104,17 @@
       "t": 1798730450.51549,
       "sec": 3600.033,
       "id": "xca2cba"
+    },
+    {
+      "t": 1798730487.6555703,
+      "sec": 3476.461995,
+      "id": "xca2ci2"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xca2ci2",
+      "folder": "DEANKT - KNOWLEDGE OR LADY"
+    }
+  ]
 }
