@@ -62,39 +62,16 @@
       "part_len": 3600,
       "total": 5,
       "done": 5
+    },
+    "1FXir4W1w5XH6DfQrZAGlcBuyOnSNz2UO": {
+      "title": "LANGSUNG SAJA KITA PILIH YANG MANA\uff1f\uff1f TRILOGY OF THE MOON [yKCsLfVYxgk]",
+      "duration": 15154.689161,
+      "part_len": 3600,
+      "total": 5,
+      "done": 1
     }
   },
   "uploads": [
-    {
-      "t": 1798652568.7456403,
-      "sec": 3600.032667,
-      "id": "xc9sqjm"
-    },
-    {
-      "t": 1798652618.051501,
-      "sec": 3600.033,
-      "id": "xc9sqri"
-    },
-    {
-      "t": 1798652664.3083742,
-      "sec": 3600.033,
-      "id": "xc9sqz2"
-    },
-    {
-      "t": 1798652700.3925903,
-      "sec": 2592.968005,
-      "id": "xc9sr2i"
-    },
-    {
-      "t": 1798652832.2478306,
-      "sec": 3600.032667,
-      "id": "xc9srk6"
-    },
-    {
-      "t": 1798652885.2037022,
-      "sec": 3600.033,
-      "id": "xc9srqe"
-    },
     {
       "t": 1798730398.3805065,
       "sec": 3600.033,
@@ -109,7 +86,17 @@
       "t": 1798730487.6555703,
       "sec": 3476.461995,
       "id": "xca2ci2"
+    },
+    {
+      "t": 1798754059.593613,
+      "sec": 3600.032667,
+      "id": "xca4tui"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xca4tui",
+      "folder": "DEANKT - TRILOGY OF THE MOON"
+    }
+  ]
 }
