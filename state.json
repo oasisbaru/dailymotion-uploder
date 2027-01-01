@@ -75,7 +75,7 @@
       "duration": 11311.101,
       "part_len": 3600,
       "total": 4,
-      "done": 3
+      "done": 4
     }
   },
   "uploads": [
@@ -118,7 +118,17 @@
       "t": 1798829551.5474105,
       "sec": 3600.001,
       "id": "xcadpum"
+    },
+    {
+      "t": 1798829563.8323364,
+      "sec": 511.101,
+      "id": "xcadpw6"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xcadpw6",
+      "folder": "first"
+    }
+  ]
 }
