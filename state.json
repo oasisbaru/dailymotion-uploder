@@ -89,7 +89,7 @@
       "duration": 13864.621,
       "part_len": 3600,
       "total": 4,
-      "done": 3
+      "done": 4
     }
   },
   "uploads": [
@@ -122,7 +122,17 @@
       "t": 1798850692.0994372,
       "sec": 3600.001,
       "id": "xcaf6l2"
+    },
+    {
+      "t": 1798850720.2037141,
+      "sec": 3064.621,
+      "id": "xcaf6nu"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xcaf6nu",
+      "folder": "first"
+    }
+  ]
 }
