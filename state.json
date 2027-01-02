@@ -96,7 +96,7 @@
       "duration": 7125.089524,
       "part_len": 3600,
       "total": 2,
-      "done": 1
+      "done": 2
     }
   },
   "uploads": [
@@ -139,7 +139,17 @@
       "t": 1798850806.1909575,
       "sec": 3600.032667,
       "id": "xcaf6x6"
+    },
+    {
+      "t": 1798850859.8072634,
+      "sec": 3525.089002,
+      "id": "xcaf73y"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xcaf73y",
+      "folder": "DEANKT - IRL KOREA SERIES"
+    }
+  ]
 }
