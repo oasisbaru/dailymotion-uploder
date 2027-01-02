@@ -97,6 +97,13 @@
       "part_len": 3600,
       "total": 2,
       "done": 2
+    },
+    "18hRViw44f8YGXWyp1EQs3Hvfl9rTcJ_q": {
+      "title": "LIVE IRL KOREA - MENCARI GEMBOK YANG HILANG [NX_fZe-5bQ4]",
+      "duration": 8653.194739,
+      "part_len": 3600,
+      "total": 3,
+      "done": 1
     }
   },
   "uploads": [
@@ -144,7 +151,17 @@
       "t": 1798850859.8072634,
       "sec": 3525.089002,
       "id": "xcaf73y"
+    },
+    {
+      "t": 1798850976.4500883,
+      "sec": 3600.032667,
+      "id": "xcaf7ja"
     }
   ],
-  "antre": []
+  "antre": [
+    {
+      "id": "xcaf7ja",
+      "folder": "DEANKT - IRL KOREA SERIES"
+    }
+  ]
 }
